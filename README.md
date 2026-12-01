@@ -6,7 +6,7 @@
 [![Edge Cognitive Core](https://img.shields.io/badge/MCP_Core-Model--Agnostic_%7C_Private_BYOC-8B5CF6?style=flat-square&logo=cloudflare&logoColor=white)](https://tsimon.me/#contact)
 [![Languages](https://img.shields.io/badge/Languages-FR_%7C_EN_%7C_ES-374151?style=flat-square)](#)
 
-> **13+ years of enterprise IT, NOC operations, and cloud infrastructure engineering** evolved into sovereign **Edge AI**, **Cloudflare Zero-Trust architectures**, and **model-agnostic Model Context Protocol (MCP) cognitive systems**.
+> **13+ years of enterprise IT, NOC operations, and cloud infrastructure engineering** evolved into **AI Engineering**, **Edge Zero-Trust architectures**, and **model-agnostic Model Context Protocol (MCP) cognitive systems**.
 
 ## Production Systems & Repositories
 
