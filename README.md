@@ -37,16 +37,16 @@ A proprietary, stateful semantic memory engine and **Model Context Protocol (MCP
 * **Zero-Trust Multi-Surface Context Bus:** Unifies IDE coding agents, CLI terminals, Web MCP clients (via OAuth 2.1 + Cloudflare Zero Trust OIDC), and Raspberry Pi 5 edge daemons behind a live Cognitive NOC web dashboard.
 * **Access & Deployment Inquiries:** Source code is private to protect IP and operational security. Technical architecture walkthroughs and custom BYOC deployments are available via [tsimon.me](https://tsimon.me/#contact).
 
-### 2. [`raspberry-pi-cloudflare-network-operations-monitor`](https://github.com/t0m-a/raspberry-pi-cloudflare-network-operations-monitor): AI-Assisted Edge & LAN NOC Monitor
-A 24/7 Network Operations Center (NOC) observability and diagnostics suite running on **Raspberry Pi 5 (ARM64)** behind **Cloudflare Zero-Trust Tunnels**.
-* **Full-Spectrum Telemetry:** Continuously audits local system vitals (CPU, thermal headroom, disk I/O, Docker containers), **local LAN endpoints**, and upstream Cloudflare edge tunnel health.
-* **Gemma 4 Autonomous Diagnostics:** Pipes anomalous network and host telemetry into a local **Gemma 4** LLM instance to generate immediate root-cause assessments and remediation steps without cloud data leakage.
+### 2. AI-Assisted Edge & LAN NOC Monitor (`Private Repository`)
+A 24/7 Network Operations Center (NOC) observability and diagnostics architecture designed for **Cloudflare Workers / Durable Objects** and **Raspberry Pi 5 (ARM64)** behind **Cloudflare Zero-Trust Tunnels**.
+* **Full-Spectrum Telemetry:** Audits local system vitals (CPU, thermal headroom, disk I/O, Docker containers), **local LAN endpoints**, and upstream Cloudflare multi-zone edge traffic and compute quotas.
+* **Gemma 4 Autonomous Diagnostics:** Pipes anomalous network and host telemetry into **Gemma 4** to generate immediate root-cause assessments and remediation steps.
 * **Real-Time Telegram Alerting:** Dispatches structured incident summaries, latency spikes, and AI-generated diagnostic reports straight to operations channels via the **Telegram Bot API**.
 
-### 3. [`boliviaremote-work-website`](https://github.com/t0m-a/boliviaremote-work-website): Agentic Opportunity Intelligence ([`boliviaremote.work`](https://boliviaremote.work))
-Multi-stage reconnaissance and evaluation pipeline transitioned from a local Python agent into a public web platform deployed on **Cloudflare Workers** (`boliviaremote.work`).
+### 3. [`boliviaremote.work`](https://boliviaremote.work): Agentic Remote Opportunity Intelligence (`Private Repository`)
+Multi-stage reconnaissance and evaluation pipeline deployed on **Cloudflare Workers**, **D1**, **Vectorize**, and **Durable Objects** as a public zero-PII platform at [`boliviaremote.work`](https://boliviaremote.work).
 * **Deterministic 100-Point Scoring Engine:** Evaluates remote engineering and consulting roles across technical stack alignment, compensation bands, trilingual requirements (EN/FR/ES), and LATAM/Bolivia residency eligibility.
-* **Automated Extraction Workflows:** Strips noise from unstructured job feeds and RFP boards into structured, high-signal operational briefs.
+* **Automated Extraction Workflows:** Strips noise from unstructured job feeds and direct ATS endpoints into structured, high-signal operational briefs.
 
 ### 4. [`MinkaLab`](https://github.com/t0m-a/minkalab-net-website): Applied Security Advisory, Digital Hygiene & AI Trainings ([`minkalab.net`](https://minkalab.net))
 * Applied research and civic-tech initiative delivering workshops in digital hygiene and personal security (ES), digital citizenship trainings, and courses in applied English and Artificial Intelligence. Framework at the root of `boliviaremote.work`.
@@ -66,6 +66,6 @@ Multi-stage reconnaissance and evaluation pipeline transitioned from a local Pyt
 
 ## Connect & Collaborate
 
-* **Portfolio & Advisory:** [tsimon.me](https://tsimon.me)
-* **MinkaLab Initiative:** [minkalab.net](https://minkalab.net)
+* **Portfolio & Advisory:** [tsimon.me](https://tsimon.me) ([`tsimon-me-website`](https://github.com/t0m-a/tsimon-me-website))
+* **MinkaLab Initiative:** [minkalab.net](https://minkalab.net) ([`minkalab-net-website`](https://github.com/t0m-a/minkalab-net-website))
 * **Bolivia Remoto Platform:** [boliviaremote.work](https://boliviaremote.work)
