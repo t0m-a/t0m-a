@@ -1,9 +1,9 @@
-# Thomas Simon — Senior Systems Engineer | Edge AI & Zero-Trust Architect
+# Thomas Simon | Senior Systems Engineer, Edge AI & Zero-Trust Architect
 
 [![Website](https://img.shields.io/badge/Portfolio-tsimon.me-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://tsimon.me)
-[![Minka Lab](https://img.shields.io/badge/Initiative-minkalab.net-10B981?style=flat-square&logo=cloudflare&logoColor=white)](https://minkalab.net)
+[![MinkaLab](https://img.shields.io/badge/Initiative-minkalab.net-10B981?style=flat-square&logo=cloudflare&logoColor=white)](https://minkalab.net)
 [![Bolivia Remoto](https://img.shields.io/badge/Platform-boliviaremote.work-F59E0B?style=flat-square&logo=cloudflare-workers&logoColor=white)](https://boliviaremote.work)
-[![Semantic Brain](https://img.shields.io/badge/MCP_Core-brain.tsimon.me-8B5CF6?style=flat-square&logo=serverless&logoColor=white)](https://brain.tsimon.me)
+[![Edge Cognitive Core](https://img.shields.io/badge/MCP_Core-Private_Architecture-8B5CF6?style=flat-square&logo=cloudflare&logoColor=white)](https://tsimon.me/#contact)
 [![Languages](https://img.shields.io/badge/Languages-FR_%7C_EN_%7C_ES-374151?style=flat-square)](#)
 
 > **13+ years of enterprise IT, NOC operations, and cloud infrastructure engineering** evolved into sovereign **Edge AI**, **Cloudflare Zero-Trust architectures**, and **stateful Model Context Protocol (MCP) agentic systems**.
@@ -30,25 +30,26 @@ OPERATOR_SPEC:
 
 ## Flagship Production Systems & Repositories
 
-### 1. [`gemini-brain`](https://github.com/t0m-a/gemini-brain) — Stateful Edge Cognitive Architecture (`brain.tsimon.me`)
-A persistent semantic memory engine and **Model Context Protocol (MCP)** server running on **Cloudflare Workers** and **Durable Objects (`BrainMemoryDO`)**.
-* **Hybrid Retrieval Engine:** Combines lexical **BM25**, semantic vector embeddings (**Cloudflare Vectorize & Workers AI**), and **SQLite Knowledge Graph** traversal fused via **Reciprocal Rank Fusion (RRF)**.
-* **Nocturnal Consolidation Pipeline:** Autonomous Durable Object alarms trigger daily at `07:00 UTC` to prune episodic logs, calculate entity centrality, and synthesize long-term architectural memory.
-* **Cross-Stack Context Bus:** Unifies state across local CLI tools, IDE coding agents, and Raspberry Pi 5 edge daemons via authenticated JSON-RPC 2.0 endpoints and immutable Architecture Decision Records (ADRs).
+### 1. Sovereign Edge Cognitive Engine (`Private Repository`)
+A proprietary, stateful semantic memory engine and **Model Context Protocol (MCP)** server running on **Cloudflare Workers** and **Durable Objects**, designed for single-tenant data sovereignty and Bring-Your-Own-Cloudflare (BYOC) enterprise deployments.
+* **4-Way Hybrid Retrieval & Reranking:** Combines lexical **SQLite FTS5 (BM25)**, semantic vector embeddings (**Cloudflare Vectorize & Workers AI**), federated archive search, and **Knowledge Graph** traversal fused via **Reciprocal Rank Fusion (RRF)** and cross-encoder neural reranking.
+* **Active Memory Governance & DR:** Features autonomous nightly consolidation, semantic contradiction triage, immutable Architecture Decision Records (ADRs), before/after mutation audit diffs with rollback, and encrypted R2 snapshot backups.
+* **Zero-Trust Multi-Surface Context Bus:** Unifies IDE coding agents, CLI terminals, Web MCP clients (via OAuth 2.1 + Cloudflare Zero Trust OIDC), and Raspberry Pi 5 edge daemons behind a live Cognitive NOC web dashboard.
+* **Access & Deployment Inquiries:** Source code is private to protect IP and operational security. Technical architecture walkthroughs and custom BYOC deployments are available via [tsimon.me](https://tsimon.me/#contact).
 
-### 2. [`raspberry-pi-cloudflare-network-operations-monitor`](https://github.com/t0m-a/raspberry-pi-cloudflare-network-operations-monitor) — AI-Assisted Edge & LAN NOC Monitor
+### 2. [`raspberry-pi-cloudflare-network-operations-monitor`](https://github.com/t0m-a/raspberry-pi-cloudflare-network-operations-monitor): AI-Assisted Edge & LAN NOC Monitor
 A 24/7 Network Operations Center (NOC) observability and diagnostics suite running on **Raspberry Pi 5 (ARM64)** behind **Cloudflare Zero-Trust Tunnels**.
 * **Full-Spectrum Telemetry:** Continuously audits local system vitals (CPU, thermal headroom, disk I/O, Docker containers), **local LAN endpoints**, and upstream Cloudflare edge tunnel health.
 * **Gemma 4 Autonomous Diagnostics:** Pipes anomalous network and host telemetry into a local **Gemma 4** LLM instance to generate immediate root-cause assessments and remediation steps without cloud data leakage.
 * **Real-Time Telegram Alerting:** Dispatches structured incident summaries, latency spikes, and AI-generated diagnostic reports straight to operations channels via the **Telegram Bot API**.
 
-### 3. [`boliviaremote.work AI powered remote work platform`](https://github.com/t0m-a/boliviaremote-work-website) — Agentic Opportunity Intelligence ([`boliviaremote.work`](https://boliviaremote.work))
-Multi-stage reconnaissance and evaluation pipeline transitioned from a local Python agent into a public web platform deployed on **Cloudflare Workers** (`boliviaremote.work` / `scout.tsimon.me`).
+### 3. [`boliviaremote-work-website`](https://github.com/t0m-a/boliviaremote-work-website): Agentic Opportunity Intelligence ([`boliviaremote.work`](https://boliviaremote.work))
+Multi-stage reconnaissance and evaluation pipeline transitioned from a local Python agent into a public web platform deployed on **Cloudflare Workers** (`boliviaremote.work`).
 * **Deterministic 100-Point Scoring Engine:** Evaluates remote engineering and consulting roles across technical stack alignment, compensation bands, trilingual requirements (EN/FR/ES), and LATAM/Bolivia residency eligibility.
 * **Automated Extraction Workflows:** Strips noise from unstructured job feeds and RFP boards into structured, high-signal operational briefs.
 
-### 5. [`MinkaLab`](https://github.com/t0m-a/MinkaLab) — Applied Security Advisory, Digital Hygiene & AI Trainings
-* Applied research and civic-tech initiative delivering workshops in digital hygiene and personal security (ES), digital citizenship trainings and courses in applied English and Artificial Intelligence. Framework at the root of boliviaremote.work creation.
+### 4. [`MinkaLab`](https://github.com/t0m-a/minkalab-net-website): Applied Security Advisory, Digital Hygiene & AI Trainings ([`minkalab.net`](https://minkalab.net))
+* Applied research and civic-tech initiative delivering workshops in digital hygiene and personal security (ES), digital citizenship trainings, and courses in applied English and Artificial Intelligence. Framework at the root of `boliviaremote.work`.
 
 ---
 
@@ -66,5 +67,5 @@ Multi-stage reconnaissance and evaluation pipeline transitioned from a local Pyt
 ## Connect & Collaborate
 
 * **Portfolio & Advisory:** [tsimon.me](https://tsimon.me)
-* **Minka Lab Initiative:** [minkalab.net](https://minkalab.net)
+* **MinkaLab Initiative:** [minkalab.net](https://minkalab.net)
 * **Bolivia Remoto Platform:** [boliviaremote.work](https://boliviaremote.work)
