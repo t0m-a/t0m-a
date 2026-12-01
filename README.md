@@ -29,7 +29,7 @@ Multi-stage reconnaissance and evaluation pipeline deployed on **Cloudflare Work
 * **Deterministic 100-Point Scoring Engine:** Evaluates remote engineering and consulting roles across technical stack alignment, compensation bands, trilingual requirements (EN/FR/ES), and LATAM/Bolivia residency eligibility.
 * **Automated Extraction Workflows:** Strips noise from unstructured job feeds and direct ATS endpoints into structured, high-signal operational briefs.
 
-### 4. [`MinkaLab`](https://github.com/t0m-a/minkalab-net-website): Trainings in Applied Personal Security, Digital Hygiene and Citizenship & AI Literacy ([`minkalab.net`](https://minkalab.net))
+### 4. [`MinkaLab`](https://github.com/t0m-a/minkalab-net-website): Educational Tech Project in La Paz, Bolivia ([`minkalab.net`](https://minkalab.net))
 * Applied research and civic-tech initiative delivering workshops in digital hygiene and personal security (ES), digital citizenship trainings, and courses in applied English and Artificial Intelligence. Framework at the root of `boliviaremote.work`.
 
 ---
