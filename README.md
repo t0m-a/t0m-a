@@ -1,4 +1,4 @@
-# Thomas Simon | Senior Systems Engineer, Edge AI & Zero-Trust Architect
+# Thomas Simon | Systems Architect · NOC & AI Context Engineer
 
 [![Website](https://img.shields.io/badge/Portfolio-tsimon.me-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://tsimon.me)
 [![MinkaLab](https://img.shields.io/badge/Initiative-minkalab.net-10B981?style=flat-square&logo=cloudflare&logoColor=white)](https://minkalab.net)
@@ -30,17 +30,6 @@ Multi-stage reconnaissance and evaluation pipeline deployed on **Cloudflare Work
 
 ### 4. [`MinkaLab`](https://github.com/t0m-a/minkalab-net-website): Applied Security Advisory, Digital Hygiene & AI Trainings ([`minkalab.net`](https://minkalab.net))
 * Applied research and civic-tech initiative delivering workshops in digital hygiene and personal security (ES), digital citizenship trainings, and courses in applied English and Artificial Intelligence. Framework at the root of `boliviaremote.work`.
-
----
-
-## Technical Stack & Operational Matrix
-
-| Domain | Technologies & Tooling |
-|---|---|
-| **Edge & Cloud Infrastructure** | Cloudflare Workers, Durable Objects, Vectorize, Zero-Trust Tunnels (`cloudflared`), DNS/WAF, Microsoft Azure (AZ-104), Linux (Debian/Ubuntu/HP-UX), Windows Server, VMware |
-| **AI & Context Engineering** | Model Context Protocol (MCP), Gemma 4, Ollama, Cloudflare Workers AI, Qdrant Vector DB, FastEmbed (ONNX), Hybrid RAG (BM25 + Vector + Graph RRF) |
-| **Languages & Automation** | Python 3, SQL (SQLite / Oracle), PowerShell, Bash, JavaScript / TypeScript (Workers), JSON-RPC 2.0, REST APIs |
-| **Observability & SecOps** | Custom Python NOC Daemons, Telegram Bot Telemetry, Liongard, Acronis Cloud, Fortinet / Cisco Firewalls, Active Directory, Global SSO |
 
 ---
 
