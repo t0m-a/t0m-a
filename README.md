@@ -8,26 +8,6 @@
 
 > **13+ years of enterprise IT, NOC operations, and cloud infrastructure engineering** evolved into sovereign **Edge AI**, **Cloudflare Zero-Trust architectures**, and **stateful Model Context Protocol (MCP) agentic systems**.
 
-```yaml
-OPERATOR_SPEC:
-  identity: "Thomas Simon (t0m-a)"
-  role: "Senior Systems Engineer, NOC Specialist & Edge AI Architect"
-  base: "La Paz, Bolivia (UTC-4) | Global Remote"
-  languages:
-    french: "Native"
-    english: "Fluent (Executive / Technical)"
-    spanish: "Professional Working"
-  core_domains:
-    - "Cloudflare Edge Stack (Workers, Durable Objects, Vectorize, Zero-Trust Tunnels)"
-    - "Sovereign ARM64 Edge Compute (Raspberry Pi 5, Docker, Qdrant, Ollama / Gemma 4)"
-    - "Context Engineering & Agentic Workflows (MCP JSON-RPC, Hybrid RAG, RRF)"
-    - "Enterprise NOC & Multi-Tenant Infrastructure (40+ environments, 1,500+ endpoints)"
-  certifications:
-    - "Liongard Certified Partner"
-    - "Acronis Cloud Tech & Cloud Sales Certified Professional"
-    - "Microsoft Azure Administrator (AZ-104 Track)"
-```
-
 ## Flagship Production Systems & Repositories
 
 ### 1. Sovereign Edge Cognitive Engine (`Private Repository`)
