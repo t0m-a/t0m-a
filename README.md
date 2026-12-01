@@ -19,10 +19,11 @@ A proprietary, **model-agnostic** institutional memory engine and **Model Contex
 * **Access & BYOC Deployments:** Source code is private to protect IP and operational security. Technical architecture walkthroughs and fixed-scope deployments inside your own Cloudflare account are available via [tsimon.me](https://tsimon.me/#contact).
 
 ### 2. AI-Assisted NOC Monitor (`Private Repository`)
-A 24/7 Network Operations Center (NOC) observability and diagnostics architecture designed for **Cloudflare Infrastructure & Services**, at the edge **Linux Systems** and **IoT device** behind **Cloudflare Zero-Trust Tunnels**.
+A 24/7 Network Operations Center (NOC) observability and diagnostics architecture designed for **Cloudflare Infrastructure & Services**, at the edge **Linux Systems** and **IoT devices** behind **Cloudflare Zero-Trust Tunnels**.
 * **Full-Spectrum Telemetry:** Audits local system vitals (CPU, thermal headroom, disk I/O, Docker containers), **local LAN endpoints**, and upstream Cloudflare multi-zone edge traffic and compute quotas.
 * **Gemma 4 Autonomous Diagnostics:** Pipes anomalous network and host telemetry into **Gemma 4** to generate immediate root-cause assessments and remediation steps.
 * **Real-Time Alerting:** Dispatches structured incident summaries, latency spikes, and AI-generated diagnostic reports straight to custom operations channels.
+* Information requests at [tsimon.me](https://tsimon.me/#contact)
 
 ### 3. [`boliviaremote.work`](https://boliviaremote.work): AI-Native Remote Work Intelligence (`Private Repository`)
 A free, zero-PII autonomous platform on **Cloudflare Workers** built to help professionals in **Bolivia** discover, verify, and evaluate **100% remote international roles** across **86+ monitored global and regional sources** without geo-restriction traps, recycled ghost jobs, or payout opacity.
