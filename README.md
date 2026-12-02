@@ -38,6 +38,6 @@ A free, zero-PII autonomous platform on **Cloudflare Workers** built to help pro
 
 ## Connect & Collaborate
 
-* **Portfolio & Advisory:** [tsimon.me](https://tsimon.me) ([`tsimon-me-website`](https://github.com/t0m-a/tsimon-me-website))
-* **MinkaLab Initiative:** [minkalab.net](https://minkalab.net) ([`minkalab-net-website`](https://github.com/t0m-a/minkalab-net-website))
+* **Portfolio & Advisory:** [tsimon.me](https://tsimon.me)
+* **MinkaLab Initiative:** [minkalab.net](https://minkalab.net)
 * **Bolivia Remote Work Platform:** [boliviaremote.work](https://boliviaremote.work)
