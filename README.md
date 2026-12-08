@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/Portfolio-tsimon.me-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://tsimon.me)
 [![MinkaLab](https://img.shields.io/badge/Initiative-minkalab.net-10B981?style=flat-square&logo=cloudflare&logoColor=white)](https://minkalab.net)
 [![Bolivia Remoto](https://img.shields.io/badge/Platform-boliviaremote.work-F59E0B?style=flat-square&logo=cloudflare-workers&logoColor=white)](https://boliviaremote.work)
-[![Lemon Ledger](https://img.shields.io/badge/Lemon_Ledger-lemonledger.dev-FACC15?style=flat-square&logo=cloudflare&logoColor=111827)](https://lemonledger.dev)
+[![Lemon Ledger](https://img.shields.io/badge/Lemon_Ledger-lemonledger.dev-FACC15?style=flat-square&logo=cloudflare&logoColor=111827)](https://lemonledger.dev/dashboard)
 [![Languages](https://img.shields.io/badge/Languages-FR_%7C_EN_%7C_ES-374151?style=flat-square)](#)
 
 > **13+ years of enterprise IT, NOC operations, and cloud infrastructure engineering** evolved into **AI Engineering**, **Edge Zero-Trust architectures**, and **model-agnostic Model Context Protocol (MCP) cognitive systems**.
