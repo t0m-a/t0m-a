@@ -1,4 +1,4 @@
-# Senior Support and NOC Engineer
+# Senior System and NOC Engineer
 
 [![Website](https://img.shields.io/badge/Portfolio-tsimon.me-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://tsimon.me)
 [![MinkaLab](https://img.shields.io/badge/Initiative-minkalab.net-10B981?style=flat-square&logo=cloudflare&logoColor=white)](https://minkalab.net)
