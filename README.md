@@ -7,9 +7,6 @@
 
 > **13+ years of enterprise IT, NOC operations, and cloud infrastructure engineering** evolved into **AI Engineering**, **Edge Zero-Trust architectures**, and **model-agnostic Model Context Protocol (MCP) cognitive systems**.
 
-### 1. [`Lemon Ledger`](https://github.com/t0m-a/lemon-ledger): Model-Agnostic Edge Memory Engine ([`lemonledger.dev`](https://lemonledger.dev) | `Apache-2.0 / MIT`)
-A **model-agnostic** persistent memory ledger and **Model Context Protocol (MCP)** server running on **Cloudflare Workers** and **Durable Objects**. Built for single-tenant data sovereignty, zero LLM vendor lock-in, and low-overhead edge operation (public release: **work in progress**).
-
 ### 2. [`boliviaremote.work`](https://boliviaremote.work): AI-Native Remote Work Intelligence (`Private Repository`)
 A free, zero-PII autonomous platform on **Cloudflare Workers** built to help professionals in **Bolivia** discover, verify, and evaluate **100% remote international roles** across **86+ monitored global and regional sources** without geo-restriction traps, recycled ghost jobs, or payout opacity.
 * **3-Layer AI & Cognitive Memory Engine:** Pairs a persistent job ledger and cross-board ghost-job tracker with knowledge graph mapping verified Bolivia payout rails, EOR pathways, and 12 bilingual contractor playbooks (`W-8BEN`, UTC-4 overlap, local legal/tax guide at `/guia-legal-fiscal`).
