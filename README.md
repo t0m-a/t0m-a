@@ -8,13 +8,8 @@
 
 > **13+ years of enterprise IT, NOC operations, and cloud infrastructure engineering** evolved into **AI Engineering**, **Edge Zero-Trust architectures**, and **model-agnostic Model Context Protocol (MCP) cognitive systems**.
 
-## Production Systems & Repositories
-
 ### 1. [`Lemon Ledger`](https://github.com/t0m-a/lemon-ledger): Model-Agnostic Edge Memory Engine ([`lemonledger.dev`](https://lemonledger.dev) | `Apache-2.0 / MIT`)
-A **model-agnostic** persistent memory ledger and **Model Context Protocol (MCP)** server running on **Cloudflare Workers** and **Durable Objects**. Built for single-tenant data sovereignty, zero LLM vendor lock-in, and low-overhead edge operation (clean-room public release in progress).
-* **Model-Agnostic Multi-Agent Continuity:** Connects **Claude, Cursor, Gemini, Codex, IDE agents, and CLI tools** to one persistent context layer over Streamable HTTP MCP, pairing hybrid lexical + semantic retrieval with durable architectural decisions and automated background consolidation.
-* **Active Memory Governance & Auditability:** Guards against context drift with semantic **contradiction triage**, first-class **outcome validation**, **before/after mutation diffs with rollback**, and a **live Cognitive Dashboard**.
-* **Federated Access & Connectivity:** Supports **hybrid cloud-to-LAN federation** alongside an **OAuth 2.1 / OIDC connector module** for secure multi-client authentication.
+A **model-agnostic** persistent memory ledger and **Model Context Protocol (MCP)** server running on **Cloudflare Workers** and **Durable Objects**. Built for single-tenant data sovereignty, zero LLM vendor lock-in, and low-overhead edge operation (public release: **work in progress**).
 
 ### 2. [`boliviaremote.work`](https://boliviaremote.work): AI-Native Remote Work Intelligence (`Private Repository`)
 A free, zero-PII autonomous platform on **Cloudflare Workers** built to help professionals in **Bolivia** discover, verify, and evaluate **100% remote international roles** across **86+ monitored global and regional sources** without geo-restriction traps, recycled ghost jobs, or payout opacity.
