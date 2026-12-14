@@ -16,11 +16,8 @@ A free, zero-PII autonomous platform on **Cloudflare Workers** built to help pro
 ### 3. [`MinkaLab`](https://github.com/t0m-a/minkalab-net-website): Educational Tech Project in La Paz, Bolivia ([`minkalab.net`](https://minkalab.net))
 * Applied research and civic-tech initiative delivering workshops in digital hygiene and personal security (ES), digital citizenship trainings, and courses in applied English and Artificial Intelligence. Framework at the root of `boliviaremote.work`.
 
----
-
 ## Connect & Collaborate
 
 * **Portfolio & Advisory:** [tsimon.me](https://tsimon.me)
-* **Lemon Ledger:** [lemonledger.dev](https://lemonledger.dev)
 * **MinkaLab Initiative:** [minkalab.net](https://minkalab.net)
 * **Bolivia Remote Work Platform:** [boliviaremote.work](https://boliviaremote.work)
